@@ -1,6 +1,13 @@
 # Changelog
 
+## natcpp 0.3.2.9000
+
+- force native routines to be called via registered symbols (fixes
+  R-devel check NOTE).
+
 ## natcpp 0.3.2
+
+CRAN release: 2026-09-26
 
 - the `threads` argument of
   [`c_weighted_jaccard_sparse()`](https://natverse.org/natcpp/reference/c_weighted_jaccard_sparse.md)
